@@ -1,0 +1,19 @@
+kortix_version = 1
+
+[project]
+name = "Machine Test"
+description = ""
+
+[runtime]
+root = ".opencode"
+
+[env]
+required = []
+optional = []
+
+[[connectors]]
+slug = "google_sheets"
+provider = "pipedream"
+credential = "per_user"
+app = "google_sheets"
+account = "default"
